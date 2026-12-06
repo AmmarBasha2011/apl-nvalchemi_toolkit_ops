@@ -1,0 +1,20 @@
+{
+  "name": "nvalchemi_toolkit_ops",
+  "package": "nvalchemi-toolkit-ops",
+  "version": "1.0.0",
+  "title": "مكتبة nvalchemi_toolkit_ops — مكتبة nvalchemiops للغة APL للغة APL",
+  "description": "مكتبة nvalchemiops للغة APL. كلمات عربية للغة APL تلف حزمة nvalchemiops.",
+  "entry": "nvalchemi_toolkit_ops_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nvalchemi-toolkit-ops"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nvalchemi_toolkit_ops"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nvalchemi_toolkit_ops"
+}
